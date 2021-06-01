@@ -13,4 +13,5 @@ Rover Site(s):
 https://github.com/chrisccerami/mars-photo-api
 https://mars-photos.herokuapp.com/ <<CORS compatible>>
 
-<iframe width="728" height="546" src="https://www.youtube.com/embed/GND10sWq0n0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+Project Lessons Learned:
+https://www.youtube.com/watch?v=GND10sWq0n0
